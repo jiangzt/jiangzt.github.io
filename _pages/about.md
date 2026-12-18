@@ -35,6 +35,9 @@ I did some works on 2D/3D Generation, Multimodal Large Language Model, Image Den
 <dt>ProPhy: Progressive Physical Alignment for Dynamic World Simulation</dt>
 <dd style="margin-left:0;">Zijun Wang, Panwen Hu, Jing Wang, Terry Jingchen Zhang, Yuhao Cheng, Long Chen, Yiqiang Yan, <strong>Zutao Jiang</strong>, Hanhui Li, Xiaodan Liang</dd>
 <dd style="margin-left:0;">CVPR, 2026 (Oral) <a href="https://openaccess.thecvf.com/content/CVPR2026/papers/Wang_ProPhy_Progressive_Physical_Alignment_for_Dynamic_World_Simulation_CVPR_2026_paper.pdf">[Paper]</a> <a href="https://github.com/zijunwa/ProPhy">[Code]</a></dd>
+<dt style="grid-column:1 / -1; margin-top:12px;">ProWorld: Multi-View World Model with Proprioceptive Feedback for Closed-Loop Policy Evaluation</dt>
+<dd style="grid-column:1 / -1; margin-left:0;">Zijun Wang, Tianyi Yan, Haokun Lin, Panwen Hu, Bohang He, Siyu Ren, Xiaoyu Guo, Weijia Liufu, Shuoshuo Xue, Fengjiao Chen, Zipeng Ye, Xuezhi Cao, <strong>Zutao Jiang</strong>, Hanhui Li, Xiaodan Liang</dd>
+<dd style="grid-column:1 / -1; margin-left:0;">Accepted at ICLR 2027 <a href="https://arxiv.org/abs/2610.15294">[Paper]</a> <a href="https://zijunwa.github.io/proworld/">[Project]</a></dd>
 </dl>
 
 <dl>
