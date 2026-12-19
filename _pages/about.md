@@ -80,21 +80,9 @@ I did some works on 2D/3D Generation, Multimodal Large Language Model, Image Den
 </li>
 </ul>
 </section>
-<section class="pubs-group" aria-labelledby="pub-group-2">
-<h3 id="pub-group-2">Multimodal Large Language Model</h3>
-<ul class="pubs-list" role="list">
-<li class="pubs-entry">
-<div class="pubs-thumb"><img src="../images/pix2code.png" alt="Web2Code" loading="lazy"></div>
-<div class="pubs-copy">
-<h4 class="pubs-title">Web2Code: A Large-scale Webpage-to-Code Dataset and Evaluation Framework for Multimodal LLMs</h4>
-<p class="pubs-authors">Sukmin Yun, Haokun Lin, Rusiru Thushara, Mohammad Qazim Bhat, Yongxin Wang, <strong>Zutao Jiang</strong>, Mingkai Deng, Jinhong Wang, Tianhua Tao, Junbo Li, Haonan Li, Preslav Nakov, Timothy Baldwin, Zhengzhong Liu, Eric P. Xing, Xiaodan Liang, Zhiqiang Shen</p>
-<p class="pubs-meta">NeurIPS 2024 <span class="pubs-links"><a href="https://github.com/MBZUAI-LLM/web2code">[Code]</a></span></p>
-</div>
-</li>
-</ul>
-</section>
+
 <section class="pubs-group" aria-labelledby="pub-group-3">
-<h3 id="pub-group-3">2D Generation</h3>
+<h3 id="pub-group-3">Visual Generation</h3>
 <ul class="pubs-list" role="list">
 <li class="pubs-entry">
 <div class="pubs-thumb"><img src="../images/RealignDiff.png" alt="RealignDiff" loading="lazy"></div>
@@ -112,11 +100,6 @@ I did some works on 2D/3D Generation, Multimodal Large Language Model, Image Den
 <p class="pubs-meta">ECCV 2024 <span class="pubs-links"><a href="https://github.com/Enderfga/HumanRefiner">[Code]</a></span></p>
 </div>
 </li>
-</ul>
-</section>
-<section class="pubs-group" aria-labelledby="pub-group-4">
-<h3 id="pub-group-4">3D Generation</h3>
-<ul class="pubs-list" role="list">
 <li class="pubs-entry">
 <div class="pubs-thumb"><img src="../images/PTUS.png" alt="PTUS" loading="lazy"></div>
 <div class="pubs-copy">
@@ -135,9 +118,18 @@ I did some works on 2D/3D Generation, Multimodal Large Language Model, Image Den
 </li>
 </ul>
 </section>
-<section class="pubs-group" aria-labelledby="pub-group-5">
-<h3 id="pub-group-5">Image Denoising</h3>
+
+<section class="pubs-group" aria-labelledby="pub-group-2">
+<h3 id="pub-group-2">Computer Vision</h3>
 <ul class="pubs-list" role="list">
+<li class="pubs-entry">
+<div class="pubs-thumb"><img src="../images/pix2code.png" alt="Web2Code" loading="lazy"></div>
+<div class="pubs-copy">
+<h4 class="pubs-title">Web2Code: A Large-scale Webpage-to-Code Dataset and Evaluation Framework for Multimodal LLMs</h4>
+<p class="pubs-authors">Sukmin Yun, Haokun Lin, Rusiru Thushara, Mohammad Qazim Bhat, Yongxin Wang, <strong>Zutao Jiang</strong>, Mingkai Deng, Jinhong Wang, Tianhua Tao, Junbo Li, Haonan Li, Preslav Nakov, Timothy Baldwin, Zhengzhong Liu, Eric P. Xing, Xiaodan Liang, Zhiqiang Shen</p>
+<p class="pubs-meta">NeurIPS 2024 <span class="pubs-links"><a href="https://github.com/MBZUAI-LLM/web2code">[Code]</a></span></p>
+</div>
+</li>
 <li class="pubs-entry">
 <div class="pubs-thumb"><img src="../images/Dynamic.png" alt="Dynamic" loading="lazy"></div>
 <div class="pubs-copy">
@@ -146,11 +138,6 @@ I did some works on 2D/3D Generation, Multimodal Large Language Model, Image Den
 <p class="pubs-meta">TIP 2023</p>
 </div>
 </li>
-</ul>
-</section>
-<section class="pubs-group" aria-labelledby="pub-group-6">
-<h3 id="pub-group-6">Point Set Registration</h3>
-<ul class="pubs-list" role="list">
 <li class="pubs-entry">
 <div class="pubs-thumb"><img src="../images/diff_grid_map.png" alt="diff_grid_map" loading="lazy"></div>
 <div class="pubs-copy">
